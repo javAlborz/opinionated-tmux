@@ -7,7 +7,7 @@ A small tmux profile for people who navigate with the keyboard. Use Ctrl+S as th
 Clone a release into your personal config directory.
 
 ```sh
-git clone --branch v0.1.0 --depth 1 https://github.com/javAlborz/opinionated-tmux.git ~/.config/opinionated-tmux
+git clone --branch v0.1.1 --depth 1 https://github.com/javAlborz/opinionated-tmux.git ~/.config/opinionated-tmux
 ```
 
 Add this line to your active tmux config (usually `~/.tmux.conf` or `~/.config/tmux/tmux.conf`). Put your personal settings after it so they take precedence.
@@ -24,8 +24,8 @@ Press Ctrl+S, release it, then press the key.
 
 | Key | Action |
 | --- | --- |
-| c | Open a window in the active pane’s directory |
-| `\|` / `-` | Split into left/right or top/bottom panes in that directory |
+| c | Open a window in the session’s starting directory |
+| `\|` / `-` | Split into left/right or top/bottom panes in the active pane’s directory |
 | h / j / k / l | Move left, down, up, or right |
 | w / s | Pick a window or session |
 | [ | Enter vi copy mode |

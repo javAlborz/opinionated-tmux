@@ -16,7 +16,7 @@ test "$(tm show -gv prefix)" = C-s
 test "$(tm show -gv status-position)" = top
 test "$(tm show -gwv mode-keys)" = vi
 test "$(tm show -gv history-limit)" = 100000
-tm list-keys -T prefix c | grep -F 'new-window -c "#{pane_current_path}"' >/dev/null
+test "$(tm list-keys -T prefix c)" = 'bind-key -T prefix c new-window'
 tm list-keys -T prefix '|' | grep -F 'split-window -h -c "#{pane_current_path}"' >/dev/null
 tm list-keys -T prefix '-' | grep -F 'split-window -v -c "#{pane_current_path}"' >/dev/null
 tm set -g prefix C-a
